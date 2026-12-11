@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu bản thân</title>
+</head>
+
+<body>
+
+    <h1 align="center">
+        GIỚI THIỆU BẢN THÂN
+    </h1>
+
+    <hr color="pink" size="3">
+
+    <h2 align="center"></h2>
+
+    <h2>1. Thông tin cá nhân</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0"
+           width="80%" align="center">
+
+        <tr>
+            <th>Thông tin</th>
+            <th>Nội dung</th>
+        </tr>
+
+        <tr>
+            <td>Họ và tên</td>
+            <td>Nguyễn Trần Thảo Linh</td>
+        </tr>
+
+        <tr>
+            <td>Ngày sinh</td>
+            <td>12/12/2009</td>
+        </tr>
+
+        <tr>
+            <td>Lớp</td>
+            <td>12A12</td>
+        </tr>
+
+        <tr>
+            <td>sở thích</td>
+            <td>thích ăn vặt</td>
+        </tr>
+    
